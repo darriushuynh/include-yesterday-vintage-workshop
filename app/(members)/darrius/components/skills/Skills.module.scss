@@ -1,4 +1,5 @@
 .main {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -6,11 +7,87 @@
   gap: 40px;
   background-color: #fafafa;
 
+  .edge{
+      position: relative;
+      top: -150px;
+      left: 0px;
+      width:  100vw;
+      height: 200px;
+    }
+
+  .skillsBox{
+    position: relative;
+  width: 800px;
+  height: auto;
+  overflow: visible;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  }
+
+  .letterS{
+    position: relative;
+    width: 115px;
+    height: auto;
+    transform: rotate(-15deg);
+      transform-origin: top left;
+    padding: 5px;
+    top:10px;
+  }
+  .letterK{
+    position: relative;
+    width: 70px;
+    height: auto;
+    transform: rotate(7deg);
+      transform-origin: top left;
+    padding: 5px;
+    top: -10px;
+    left: 15px;
+  }
+  .letterI{
+    position: relative;
+    width: 100px;
+    height: auto;
+    transform: rotate(5deg);
+      transform-origin: top left;
+    padding: 5px;
+  }
+  .letterL{
+    position: relative;
+    width: 50px;
+    height: auto;
+    transform: rotate(-23deg);
+      transform-origin: top left;
+    padding: 5px;
+      left: -45px;
+      top: 15px;
+  }
+  .letterL2{
+    position: relative;
+    width: 50px;
+    height: auto;
+    transform: rotate(5deg);
+      transform-origin: top left;
+    padding: 5px;
+      left: -20px
+  }
+
+  .letterS2{
+    position: relative;
+    width: 60px;
+    height: auto;
+    transform: rotate(9deg);
+      transform-origin: top left;
+    padding: 5px;
+    left: -15px;
+  }
+    
   .title {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100px;
+    height: 0px;
 
     h1 {
       font-size: 3.5rem;
@@ -19,16 +96,31 @@
     }
   }
 
+  .penguin{
+    position: absolute;
+    width: 200px;
+    height: auto;
+    left: 425px;
+    top: 800;
+    z-index: 2;
+    transform: rotate(-9deg);
+      transform-origin: top left;
+  }
   .content {
+    position: relative;
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
     align-items: center;
-    width: 70%;
-    height: 600px;
+    width: 40%;
+    height: 500px;
+    top:-30px;
 
-    background-color: rgb(255, 255, 255);
-
+    //background-color: rgb(237, 254, 210);
+    background-image: url("/team/darrius/skillsBG.png");
+    background-size: auto;
+    background-position: top left;
+    background-repeat: repeat;
     // border: solid black;
     border-radius: 20px;
     box-shadow: 0 0 8px 5px rgb(245, 245, 245);
@@ -46,5 +138,14 @@
         font-size: 1rem;
       }
     }
+
+    
+      
+  }
+  .edgeTwo{
+    position: relative;
+    left: 0px;
+    width:  100vw;
+    height: auto;
   }
 }

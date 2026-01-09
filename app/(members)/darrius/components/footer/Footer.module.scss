@@ -9,12 +9,18 @@
   padding-bottom: 100px;
   background-color: #fafafa;
 
+  .tape{
+    position: absolute;
+    z-index: 0;
+    width: 600px;
+    height: auto;
+  }
   .icons {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 50px;
-
+    z-index: 1;
     a {
       color: #591129; // default color for all icons (Instagram pink)
       transition: color 0.3s;
@@ -29,5 +35,6 @@
     color: gray;
     margin: 0;
     padding: 0;
+    z-index: 1;
   }
 }

@@ -5,8 +5,9 @@
   width: 700px;
   height: 700px;
   border-radius: 10px;
+  //background-image: url("/team/darrius/abtMeBackground.jpg");
   box-shadow: 0 4px 10px #a5a5a5;
-  background-color: #eeffd3;
+  //background-color: #eeffd3;
 
   .cardImage {
     margin: 0;
@@ -21,9 +22,14 @@
   }
 
   .cardDescription {
+    flex: 1;
     display: flex;
     flex-direction: column;
     gap: 10px;
+    background-image: url("/team/darrius/abtMeBackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     padding: 30px;
 
     h2 {

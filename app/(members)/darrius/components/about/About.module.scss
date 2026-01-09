@@ -1,18 +1,21 @@
 // TODO: Add styling for your About me section!
 .main {
-  background-color: #edffd2;
-
+  //background-color: #edffd2;
+  background-image: url("/team/darrius/abtMeActualBackground.jpg");
+  background-size: auto;
+  background-position: top left;
+  background-repeat: repeat;
   .content {
     display: flex;
-    height: 1000px;
+    height: 800px;
 
     .about {
       display: flex;
       justify-content: center;
       align-items: center;
-      padding-bottom: 100px;
+      //padding-bottom: 100px;
       padding-left: 100px;
-      width: 50%;
+      //width: 50%;
     }
 
     .items {
@@ -20,50 +23,86 @@
       flex-direction: column;
       flex-wrap: wrap;
       justify-content: center;
-      width: 90%;
+      width: 100%;
+      height: 1000px;
+      background-image: url("/team/darrius/rippedPaper2.png");
+      background-size: 110% auto;
+      background-position: center;
+      background-repeat: no-repeat;
+      padding: 30px;
     }
 
     .role {
-      color: rgb(73, 73, 73);
+      color: #2E282A;
       font-size: 1rem;
     }
 
     h1 {
       margin: 8px 0 30px 0;
-      color: rgb(105, 111, 91);
+      color: #2E282A;
       font-size: 4rem;
     }
 
     .items p {
-      color: gray;
+      color: #2E282A;
       font-size: 1.25rem;
       line-height: 1.5;
     }
 
-    .picture {
+    .wholePfp{
       position: relative;
-      display: flex;
-      align-items: center;
-      padding-bottom: 90px;
-      width: 50%;
-    }
-
-    img {
-      object-fit: cover;
-      object-position: -120px;
       width: 500px;
       height: 500px;
-      border-radius: 50%;
+      overflow: visible;
+    }
+
+    .pfp {
+      position: relative;
+      top: 200px;
+      width: 75%;
+      height: 75%;
+      border-radius: 100%;
+      object-fit: cover;
+      z-index: 1;
+      box-shadow: 0 4px 10px #a5a5a5;
+    }
+
+    .maskingTapeOne{
+      position: absolute;
+      top: 10;
+      left: 180;
+      transform: rotate(45deg);
+      transform-origin: top left;
       z-index: 2;
+    }
+
+    .maskingTapeTwo{
+      position: absolute;
+      top: 325px;
+      left: 0px;
+      width: 300px;
+      height: auto;
+      transform: rotate(50deg);
+      transform-origin: top left;
+      z-index: 2;
+    }
+    img {
+      object-fit: cover;
+      object-position: center -5%;
+      width: 500px;
+      height: 500px;
+      border-radius: 100%;
+      margin-left: 100px;
+      z-index: 0;
     }
 
     .circle {
       position: absolute;
-      top: 180px;
+      top: 80px;
       left: 60px;
       width: 500px;
       height: 500px;
-      background-color: brown;
+      background-color: #156064;
       border-radius: 50%;
       z-index: 1;
     }

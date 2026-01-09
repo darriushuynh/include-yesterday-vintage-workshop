@@ -15,13 +15,18 @@ export default function About() {
             <h1>
               Hi, I'm <span>Darrius</span>!
             </h1>
-
+            <p>
+              I am interested in finding the niche between computer science and biology.
+              <br /> Whether it be in ecology or bioinformatics, I aim to create a meaningful impact with my work.            </p>
           </article>
         </section>
 
         <section className={styles.picture}>
-          <img src="/team/darrius/darrius.jpg" alt="Darrius Profile Picture" />
-          <div className={styles.circle}></div>
+          <div className={styles.wholePfp}>
+            <img src="/team/darrius/darrius.jpg" alt="Darrius Profile Picture" className ={styles.pfp}/>
+            <img src="/team/darrius/maskingTape.png" alt="Masking tape" className={styles.maskingTapeOne} />
+            <img src="/team/darrius/maskingTape3.png" alt="Masking tape Two" className={styles.maskingTapeTwo} />
+            </div>
         </section>
       </section>
     </main>

@@ -7,12 +7,20 @@ import About from "./components/about/About";
 import Skills from "./components/skills/Skills.jsx";
 import EventCard from "./components/eventCard/eventCard.jsx";
 import Footer from "./components/footer/Footer.jsx";
+//import form from "./components/form/form.jsx";
 
-const projects = ["Blogin", "Thin Ice"];
-const images = ["/team/jack/Blogin.png", "/team/darrius/thinIce.png"];
+const projects = ["Turtle", "Thin Ice"];
+const images = ["/team/darrius/turtle.png", "/team/darrius/thinIce.png"];
 const descriptions = [
-  "Blogin is a CRUD web application that allows users to create blogs about their day to day lives.",
+  "Turtle was an independent project to introduce me to Python via a storytale drawing activity.",
   "Thin Ice is a single player game that replicates a Club Penguin minigame.",
+];
+
+const projectsRowTwo = ["Sustainable Horticulture", "Summer Coding Class"];
+const imagesRowTwo = ["/team/darrius/susHort.jpg", "/team/darrius/LuaLab.png"];
+const descriptionsTwo = [
+  "I am working as a Sustainable Horticulture Inter at the UC Davis Arboretum, where I maintain gardens, analyze human-environment interactions, and design future gardens.",
+  "Over the past summer, I was to create and teach coding concepts to middle schoolers.",
 ];
 
 export default function Darrius() {
@@ -31,9 +39,23 @@ export default function Darrius() {
             return (
               <div key={index}>
                 <EventCard
-                  imageUrl={images[1]}
+                  imageUrl={images[index]}
                   title={project}
                   description={descriptions[index]}
+                ></EventCard>
+              </div>
+            );
+          })}
+        </div>
+
+        <div className={styles.card}>
+          {projectsRowTwo.map((project, index) => {
+            return (
+              <div key={index}>
+                <EventCard
+                  imageUrl={imagesRowTwo[index]}
+                  title={project}
+                  description={descriptionsTwo[index]}
                 ></EventCard>
               </div>
             );

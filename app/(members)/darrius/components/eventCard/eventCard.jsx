@@ -1,7 +1,7 @@
 // make an event card component!
 import styles from "./eventCard.module.scss";
 
-export default function eventCard({ imageUrl, title, description }) {
+export default function EventCard({ imageUrl, title, description }) {
   return (
     <div className={styles.card}>
       <div className={styles.cardImage}>

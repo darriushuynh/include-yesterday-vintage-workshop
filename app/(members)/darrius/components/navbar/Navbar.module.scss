@@ -6,7 +6,10 @@
   position: sticky;
   padding: 20px 40px 20px 100px;
   top: 0;
-  background-color: rgb(34, 34, 34);
+  background-image: url("/team/darrius/navbar.jpg");
+    background-size: auto;
+    background-position: top left;
+    background-repeat: repeat;//background-color: rgb(34, 34, 34);
   transition: background-color 0.3s ease;
   z-index: 3;
 
@@ -15,9 +18,9 @@
   //   }
 
   span {
-    color: rgb(250, 250, 250);
+    color: rgb(22, 22, 22);
     font-weight: bold;
-    font-size: 1.1rem;
+    font-size: 1.5rem;
   }
 
   .dropDown {
@@ -36,12 +39,17 @@
     flex-direction: column;
     position: absolute;
     top: 100%;
-    background: rgb(34, 34, 34);
+    background-image: url("/team/darrius/navbar.jpg");
+    background-size: auto;
+    background-position: top;
+    background-position-x: 9.5;
+    background-repeat: repeat;
+    //background: rgb(34, 34, 34);
     border: 1px solid #ddd;
     box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
 
     a {
-      color: rgb(250, 250, 250);
+      color: rgb(22, 22, 22);
       text-decoration: none;
       padding: 12px 24px;
       border-radius: 4px;
@@ -49,7 +57,7 @@
 
     a:hover {
       text-decoration: underline;
-      background-color: #111111;
+      background-color: #f0ffc3;
     }
   }
 }

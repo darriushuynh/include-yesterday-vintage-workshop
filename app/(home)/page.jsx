@@ -10,7 +10,7 @@ const teamMembers = [
   { name: "1", image: "/team/", href: "/" },
   { name: "2", image: "/team/", href: "/" },
   { name: "3", image: "/team/", href: "/" },
-  { name: "4", image: "/team/", href: "/" },
+  { name: "4", image: "/team/darrius/darrius.jpg", href: "/darrius" },
   { name: "5", image: "/team/", href: "/" },
   { name: "6", image: "/team/", href: "/" },
   { name: "7", image: "/team/", href: "/" },
